@@ -31,7 +31,7 @@ This project was built as part of my Flutter learning journey to practice buildi
 
 ## 👨‍💻 Author
 
-Aju
+Ajil
 
 ## ⭐ Future Improvements
 
