@@ -1,16 +1,41 @@
-# focus_flow
+# FocusFlow 🚀
 
-A new Flutter project.
+FocusFlow is a simple and clean Flutter productivity application designed to help users manage tasks and stay focused throughout the day.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+* Modern and minimal UI
+* Add and manage tasks
+* Mark tasks as completed
+* Clean and structured Flutter architecture
+* Lightweight and fast performance
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠 Built With
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter
+* Dart
+* Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+lib/
+core/
+constants/
+models/
+screens/
+widgets/
+
+## 🎯 Purpose
+
+This project was built as part of my Flutter learning journey to practice building scalable and well-structured mobile applications.
+
+## 👨‍💻 Author
+
+Aju
+
+## ⭐ Future Improvements
+
+* Local database storage
+* Task reminders
+* Dark mode
+* Task analytics
